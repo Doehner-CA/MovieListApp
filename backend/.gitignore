@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Database
+*.db
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
